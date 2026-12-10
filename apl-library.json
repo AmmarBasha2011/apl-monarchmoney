@@ -3,7 +3,7 @@
  "package": "monarchmoney",
  "version": "1.0.0",
  "title": "مكتبة monarchmoney للغة APL",
- "description": "مكتبة monarchmoney للغة APL. كلمات عربية للغة APL تلف حزمة monarchmoney.",
+ "description": "التعامل مع بيانات Monarch Money المالية بأسماء عربية: تسجيل الدخول والتحقق بخطوتين.",
  "entry": "monarchmoney_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
