@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة monarchmoney للغة APL
 
 مكتبة monarchmoney للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `monarchmoney`.
